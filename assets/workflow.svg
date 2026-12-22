@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="350" viewBox="0 0 1080 350" role="img" aria-label="QSpi: target-aware perception and continuous execution">
+<rect width="1080" height="350" rx="20" fill="#0f172a"/>
+<text x="40" y="47" font-family="sans-serif" font-size="23" font-weight="700" fill="#f8fafc">QSpi: target-aware perception and continuous execution</text>
+<rect x="40" y="80" width="310" height="88" rx="12" fill="#17233b" stroke="#2563eb" stroke-width="2"/>
+<text x="58" y="113" font-family="sans-serif" font-size="19" font-weight="700" fill="#f8fafc">SAM3 candidates</text>
+<text x="58" y="141" font-family="sans-serif" font-size="15" fill="#cbd5e1">Apple / destination proposals</text>
+<path d="M358 124h18m-6-6 6 6-6 6" stroke="#94a3b8" stroke-width="2" fill="none"/>
+<rect x="385" y="80" width="310" height="88" rx="12" fill="#17233b" stroke="#0891b2" stroke-width="2"/>
+<text x="403" y="113" font-family="sans-serif" font-size="19" font-weight="700" fill="#f8fafc">Qwen3-VL selector</text>
+<text x="403" y="141" font-family="sans-serif" font-size="15" fill="#cbd5e1">Candidate IDs / identity checks</text>
+<path d="M703 124h18m-6-6 6 6-6 6" stroke="#94a3b8" stroke-width="2" fill="none"/>
+<rect x="730" y="80" width="310" height="88" rx="12" fill="#17233b" stroke="#7c3aed" stroke-width="2"/>
+<text x="748" y="113" font-family="sans-serif" font-size="19" font-weight="700" fill="#f8fafc">SAM3 tracking + pi0.5</text>
+<text x="748" y="141" font-family="sans-serif" font-size="15" fill="#cbd5e1">Enhanced head / original wrist</text>
+<rect x="40" y="200" width="310" height="88" rx="12" fill="#17233b" stroke="#2563eb" stroke-width="2"/>
+<text x="58" y="233" font-family="sans-serif" font-size="19" font-weight="700" fill="#f8fafc">RGB policy baseline</text>
+<text x="58" y="261" font-family="sans-serif" font-size="15" fill="#cbd5e1">Original visual observations</text>
+<path d="M358 244h18m-6-6 6 6-6 6" stroke="#94a3b8" stroke-width="2" fill="none"/>
+<rect x="385" y="200" width="310" height="88" rx="12" fill="#17233b" stroke="#0891b2" stroke-width="2"/>
+<text x="403" y="233" font-family="sans-serif" font-size="19" font-weight="700" fill="#f8fafc">legacy / async / guided RTC</text>
+<text x="403" y="261" font-family="sans-serif" font-size="15" fill="#cbd5e1">Separate execution comparison</text>
+<path d="M703 244h18m-6-6 6 6-6 6" stroke="#94a3b8" stroke-width="2" fill="none"/>
+<rect x="730" y="200" width="310" height="88" rx="12" fill="#17233b" stroke="#7c3aed" stroke-width="2"/>
+<text x="748" y="233" font-family="sans-serif" font-size="19" font-weight="700" fill="#f8fafc">R1Arm + diagnostics</text>
+<text x="748" y="261" font-family="sans-serif" font-size="15" fill="#cbd5e1">30 Hz actions / 90 Hz control</text>
+</svg>

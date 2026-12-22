@@ -1,0 +1,9 @@
+{
+  "example_only": true,
+  "weights_included": false,
+  "runnable": false,
+  "model_config": "Choose a documented project recipe",
+  "source_revision": "Record your training commit",
+  "step": null,
+  "normalization": "Recompute from your training split"
+}

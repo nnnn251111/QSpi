@@ -1,0 +1,11 @@
+{
+  "task": "pick the red apple and place it on the black plate",
+  "state_action_order": "right J1..J7, right gripper, left J1..J7, left gripper",
+  "state_dim": 16,
+  "action_dim": 16,
+  "policy_config": "pi05_r1arm_dual_lora",
+  "dataset_fps": 30,
+  "action_horizon": 50,
+  "cameras": ["head_left", "wrist_left", "wrist_right"],
+  "mask_role": "startup validation and visualization, original RGB remains policy input"
+}

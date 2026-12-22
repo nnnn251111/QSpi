@@ -1,0 +1,13 @@
+torch==2.7.1
+torchvision==0.22.1
+transformers==5.0.0
+accelerate==1.12.0
+peft==0.18.0
+opencv-python-headless==4.11.0.86
+numpy==1.26.4
+pillow>=11,<12
+huggingface-hub>=1.3,<2
+safetensors
+pytest
+av==16.0.1
+pyarrow==20.0.0
